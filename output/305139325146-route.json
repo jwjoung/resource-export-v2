@@ -1,0 +1,142 @@
+[
+  {
+    "name": "eks-checklist-default",
+    "vpc_info": "eks-checklist / vpc-07987fa71830be3a2",
+    "id": "rtb-02777cef779335e2f",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "10.20.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0ec4995da8b22cfc0",
+    "id": "rtb-05807968f07c45f2a",
+    "associate_subnet": "subnet-0ce72694b26ef3038",
+    "route": [
+      {
+        "destination": "10.0.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-05a322060c5ce500c"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "id": "rtb-0a2e1735f99c26987",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "20.0.0.0/24",
+        "target": "tgw-019079629d28afd88"
+      },
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "192.168.0.0/16",
+        "target": "tgw-03c5e34e59d0b561f"
+      },
+      {
+        "destination": "10.0.0.0/16",
+        "target": "tgw-03c5e34e59d0b561f"
+      },
+      {
+        "destination": "15.0.0.0/16",
+        "target": "tgw-019079629d28afd88"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-099266ff7f26deaf4"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0ec4995da8b22cfc0",
+    "id": "rtb-015d4e523277bda8f",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "10.0.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "joung-ue1-sagemaker-rtb",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "rtb-051a68cceec1c7f03",
+    "associate_subnet": "subnet-010133e7b9c4f1fa8, subnet-031883e43fed7f0bb, subnet-09f4ef4871359961b",
+    "route": [
+      {
+        "destination": "10.0.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "nat-00e4cf8540a4d55e7"
+      }
+    ],
+    "region": "us-east-1"
+  },
+  {
+    "name": "joung-ue1-public-rtb",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "rtb-0ee414f346ccf1ecc",
+    "associate_subnet": "subnet-0fdab8dd4c414aa77, subnet-09e8e21c928ba8eca, subnet-0401359834d3a1b0f",
+    "route": [
+      {
+        "destination": "10.0.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-056ef8a66b3b06e19"
+      }
+    ],
+    "region": "us-east-1"
+  },
+  {
+    "name": "-",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "rtb-09715c1cdc5f4bf7f",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "10.0.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "us-east-1"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "rtb-0b68e615aa6d3b34c",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-06b2079de0b3f184c"
+      }
+    ],
+    "region": "us-east-1"
+  }
+]

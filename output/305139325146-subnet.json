@@ -1,0 +1,191 @@
+[
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "id": "subnet-0ba4b66df52da2ffa",
+    "cidr": "172.31.0.0/20",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "eks-checklist-private-ap-northeast-2d",
+    "vpc_info": "eks-checklist / vpc-07987fa71830be3a2",
+    "id": "subnet-0cdc07debdef21461",
+    "cidr": "10.20.13.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2d"
+  },
+  {
+    "name": "eks-checklist-private-ap-northeast-2a",
+    "vpc_info": "eks-checklist / vpc-07987fa71830be3a2",
+    "id": "subnet-08cd5f28499ac8eb8",
+    "cidr": "10.20.10.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "eks-checklist-private-ap-northeast-2b",
+    "vpc_info": "eks-checklist / vpc-07987fa71830be3a2",
+    "id": "subnet-053f45542fe4c208a",
+    "cidr": "10.20.11.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2b"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "id": "subnet-0ba6831114f214f21",
+    "cidr": "172.31.200.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2b"
+  },
+  {
+    "name": "eks-checklist-private-ap-northeast-2c",
+    "vpc_info": "eks-checklist / vpc-07987fa71830be3a2",
+    "id": "subnet-007d849644a26a14b",
+    "cidr": "10.20.12.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "id": "subnet-0ec00cd3df928ca96",
+    "cidr": "172.31.150.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0ec4995da8b22cfc0",
+    "id": "subnet-0ce72694b26ef3038",
+    "cidr": "10.0.0.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "id": "subnet-012ab667fab86df58",
+    "cidr": "172.31.100.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "joung-ue1-public-e",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "subnet-0401359834d3a1b0f",
+    "cidr": "10.0.2.0/24",
+    "subnet_type": "public",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1e"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "subnet-079364aad44ef1d5c",
+    "cidr": "172.31.32.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1d"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "subnet-092d0635becd8cf35",
+    "cidr": "172.31.0.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "subnet-08bf5987ea6999fa1",
+    "cidr": "172.31.16.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1c"
+  },
+  {
+    "name": "joung-ue1-public-c",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "subnet-09e8e21c928ba8eca",
+    "cidr": "10.0.1.0/24",
+    "subnet_type": "public",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1c"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "subnet-0fb8dc382fcd94b8d",
+    "cidr": "172.31.80.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1b"
+  },
+  {
+    "name": "joung-ue1-public-a",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "subnet-0fdab8dd4c414aa77",
+    "cidr": "10.0.0.0/24",
+    "subnet_type": "public",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "subnet-01cf90899b815d2aa",
+    "cidr": "172.31.64.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1f"
+  },
+  {
+    "name": "joung-ue1-private-sagemaker-e",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "subnet-010133e7b9c4f1fa8",
+    "cidr": "10.0.12.0/24",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1e"
+  },
+  {
+    "name": "joung-ue1-private-sagemaker-a",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "subnet-031883e43fed7f0bb",
+    "cidr": "10.0.10.0/24",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1a"
+  },
+  {
+    "name": "joung-ue1-private-sagemaker-c",
+    "vpc_info": "joung-ue1-vpc / vpc-056268106ae182ad6",
+    "id": "subnet-09f4ef4871359961b",
+    "cidr": "10.0.11.0/24",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1c"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0c644e0821823a638",
+    "id": "subnet-0aac6eb58e810460e",
+    "cidr": "172.31.48.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1e"
+  }
+]

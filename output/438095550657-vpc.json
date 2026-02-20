@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Kumho-middleware",
+    "id": "vpc-094721476f1c5a63f",
+    "cidr": "10.240.8.0/24",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "id": "vpc-0e01ec7dfdeae9b04",
+    "cidr": "172.31.0.0/16",
+    "region": "ap-northeast-2"
+  }
+]

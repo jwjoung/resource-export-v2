@@ -1,0 +1,170 @@
+[
+  {
+    "name": "starpass-web",
+    "id": "sg-0b9099b6d2f94fa59",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "sg-0c23f37bb4b3052bf",
+            "description": "FROM starpass-external-elb-web"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-01cb2c501938ed0e6",
+            "description": "FROM starpass-bastion"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "443",
+        "sources": [
+          {
+            "source": "sg-0c23f37bb4b3052bf",
+            "description": "FROM starpass-external-elb-web"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-was",
+    "id": "sg-06f2620c6de5e4e69",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "8080",
+        "sources": [
+          {
+            "source": "sg-05fc70919cf00b468",
+            "description": "FROM starpass-internal-elb-was"
+          },
+          {
+            "source": "sg-01cb2c501938ed0e6",
+            "description": "FROM starpass-bastion"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-01cb2c501938ed0e6",
+            "description": "FROM starpass-bastion"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "27017",
+        "sources": [
+          {
+            "source": "sg-0b46a5c41b55559fa",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-admin",
+    "id": "sg-01cac86f6dd63bce7",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "sg-0e1e9f5282b9ae6f8",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-01cb2c501938ed0e6",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "443",
+        "sources": [
+          {
+            "source": "sg-0e1e9f5282b9ae6f8",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "Zabbix",
+    "id": "sg-043e09614a44c4048",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "10050 - 10051",
+        "sources": [
+          {
+            "source": "sg-043e09614a44c4048",
+            "description": "zabbix_port"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-bastion",
+    "id": "sg-01cb2c501938ed0e6",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "118.37.116.93/32",
+            "description": "studiomnc"
+          },
+          {
+            "source": "118.37.116.217/32",
+            "description": "studio mnc"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "27017",
+        "sources": [
+          {
+            "source": "sg-0b46a5c41b55559fa",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  }
+]

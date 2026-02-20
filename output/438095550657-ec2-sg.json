@@ -1,0 +1,110 @@
+[
+  {
+    "name": "kumho-middleware-bastion-SG",
+    "id": "sg-01891731b6bcb4441",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "SSH ALL open"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "kumho-middleware-dbsafer-SG",
+    "id": "sg-013f1450c4aefc82e",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-0abadd34b134ceb33",
+            "description": "CVPN"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "kumho-middleware-tirepro-SG",
+    "id": "sg-00dc4f36a0424c246",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-0abadd34b134ceb33",
+            "description": "CVPN"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "kumho-middleware-admin-SG",
+    "id": "sg-0efef679eec1c0505",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-0abadd34b134ceb33",
+            "description": "CVPN"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "kumho-middleware-common-SG",
+    "id": "sg-0e0c37240d9e3923b",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-0abadd34b134ceb33",
+            "description": "CVPN"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "kumho-middleware-kts-SG",
+    "id": "sg-00e1e98e5006ddf99",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "sg-0abadd34b134ceb33",
+            "description": "CVPN"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  }
+]

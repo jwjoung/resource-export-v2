@@ -1,0 +1,285 @@
+[
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "rtb-8847a8f7",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-39753241"
+      }
+    ],
+    "region": "us-east-1"
+  },
+  {
+    "name": "default-main",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "rtb-0acb4a11e43679651",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "172.21.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "rtb-9f9a67f4",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-e4c73b8c"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-public",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "rtb-013065d345034c9cc",
+    "associate_subnet": "subnet-07cdbd51f796635e0, subnet-02d7a3b9321da7990, subnet-00e65ff07a3a79023, subnet-0cd76f7dfe950b0d5, subnet-0b08982dba89070b0, subnet-0e6c3c00b979baeea, subnet-0f4afda2301ff4610, subnet-05c3eb91cf1751677",
+    "route": [
+      {
+        "destination": "172.20.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "172.21.0.0/16",
+        "target": "pcx-07f2b4db5fdfd6d40"
+      },
+      {
+        "destination": "172.22.0.0/16",
+        "target": "pcx-09f9ad6a3c10736a5"
+      },
+      {
+        "destination": "172.30.0.0/16",
+        "target": "pcx-05eb7dd0e911e5cba"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-070b779bdb6894069"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-2-public-nat-rt",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "rtb-076b710135d3fd9d5",
+    "associate_subnet": "subnet-0b0ff511221e25f87, subnet-0cdd386b3b485ef2b",
+    "route": [
+      {
+        "destination": "172.21.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-00d63d4405fdc3373"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "dev-starpass-private",
+    "vpc_info": "dev-starpass-vpc / vpc-0c97542ca69427915",
+    "id": "rtb-0080c289d8e2d958a",
+    "associate_subnet": "-",
+    "route": [
+      {
+        "destination": "172.30.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "search-pri-rt",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "rtb-0dbc3b5e0793db5b6",
+    "associate_subnet": "subnet-0c9ffe4fa22795ddc, subnet-0f8f1fcc66d2ccbd3",
+    "route": [
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-2-public-bastion-rt",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "rtb-06e706f1d5976e64b",
+    "associate_subnet": "subnet-011d933fdeb4581f0, subnet-065de061279dedf13",
+    "route": [
+      {
+        "destination": "172.21.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-00d63d4405fdc3373"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "search-pub-rt",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "rtb-00e74da706aa94427",
+    "associate_subnet": "subnet-09d30684709f00fe2, subnet-0573c35d6bb54a5c4",
+    "route": [
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-e4c73b8c"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "dev-starpass-public",
+    "vpc_info": "dev-starpass-vpc / vpc-0c97542ca69427915",
+    "id": "rtb-0035f1ff7680424a7",
+    "associate_subnet": "subnet-0944b001957ed6b84, subnet-03c35c4d8aaef7d3c",
+    "route": [
+      {
+        "destination": "172.20.18.0/24",
+        "target": "pcx-05eb7dd0e911e5cba"
+      },
+      {
+        "destination": "172.30.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-0081e2cc217b8d86c"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-2-private-was-rt",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "rtb-010db2c767dab55cf",
+    "associate_subnet": "subnet-0d91b33520e65d24d, subnet-0cb138bfffd183307",
+    "route": [
+      {
+        "destination": "172.21.0.0/16",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-2-public-elb-rt",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "rtb-0d64414f1e7ac619c",
+    "associate_subnet": "subnet-07e7dda67986fae17, subnet-0449ea8ba7db2d7a5",
+    "route": [
+      {
+        "destination": "172.21.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-00d63d4405fdc3373"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-private-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "rtb-0c806647990bb7376",
+    "associate_subnet": "subnet-0dba1de496aa77fb4, subnet-0d2897c83257b510a, subnet-0bf751f291720b427, subnet-0f0053330c6a64dc4, subnet-00b163f21e89d9475, subnet-0fc71bb4de59f87fb, subnet-0cdf0bb33167be095, subnet-059c816ebf7f480f8, subnet-0e31c75aa710b676b, subnet-062b4c0ed67b5f1e8, subnet-032c049d61632e828",
+    "route": [
+      {
+        "destination": "172.20.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "172.22.0.0/16",
+        "target": "pcx-09f9ad6a3c10736a5"
+      },
+      {
+        "destination": "172.30.0.0/16",
+        "target": "pcx-05eb7dd0e911e5cba"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "nat-0939979ba3512d1fe"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-private-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "rtb-084501f995e4b19ee",
+    "associate_subnet": "subnet-03cece0a7fcb7b381, subnet-0062cdcb875bdc470, subnet-0e4c2a74d8a173747, subnet-00443a091f0bab532, subnet-02a021f5288730c8d, subnet-04d4051b799dfccd5, subnet-007cb1266b919eafc, subnet-0438103eee8b13fad, subnet-0391861d786711ec2, subnet-08d86cdb561b1ec47, subnet-01ab087db1ecc6748",
+    "route": [
+      {
+        "destination": "172.20.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "172.22.0.0/16",
+        "target": "pcx-09f9ad6a3c10736a5"
+      },
+      {
+        "destination": "172.30.0.0/16",
+        "target": "pcx-05eb7dd0e911e5cba"
+      },
+      {
+        "destination": "172.31.0.0/16",
+        "target": "pcx-0f3554c79e78eacb3"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "nat-0c2743da52b76f47d"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-2-private-rds-rt",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "rtb-0887447d4b9bdae3b",
+    "associate_subnet": "subnet-03237f8537ef95d3f, subnet-03b688e0fbb52e9b0",
+    "route": [
+      {
+        "destination": "172.20.0.0/16",
+        "target": "pcx-07f2b4db5fdfd6d40"
+      },
+      {
+        "destination": "172.21.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "172.22.0.0/16",
+        "target": "pcx-06fd4ec911e36c5fc"
+      },
+      {
+        "destination": "172.31.0.0/16",
+        "target": "pcx-0eb8ff16160a2a1d4"
+      }
+    ],
+    "region": "ap-northeast-2"
+  }
+]

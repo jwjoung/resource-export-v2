@@ -1,0 +1,92 @@
+[
+  {
+    "name": "Kumho-middleware-rds-pri-c",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "subnet-0fd6c60789f1b6d2c",
+    "cidr": "10.240.8.160/27",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "Kumho-middleware-pub-c",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "subnet-06c2dbe7e5a3abc26",
+    "cidr": "10.240.8.32/27",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "Kumho-middleware-pri-c",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "subnet-07cde31508893283b",
+    "cidr": "10.240.8.96/27",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0e01ec7dfdeae9b04",
+    "id": "subnet-0e66d0074ec499dfd",
+    "cidr": "172.31.48.0/20",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2d"
+  },
+  {
+    "name": "Kumho-middleware-pri-a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "subnet-05aa1c8141ba122bd",
+    "cidr": "10.240.8.64/27",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0e01ec7dfdeae9b04",
+    "id": "subnet-059a836598be0983c",
+    "cidr": "172.31.32.0/20",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0e01ec7dfdeae9b04",
+    "id": "subnet-0228fda52b162a974",
+    "cidr": "172.31.0.0/20",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "Kumho-middleware-rds-pri-a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "subnet-0d98b9d825e491d06",
+    "cidr": "10.240.8.128/27",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "Kumho-middleware-pub-a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "subnet-0ad48e99873f51641",
+    "cidr": "10.240.8.0/27",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0e01ec7dfdeae9b04",
+    "id": "subnet-0e37b7a50946e2bdd",
+    "cidr": "172.31.16.0/20",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2b"
+  }
+]

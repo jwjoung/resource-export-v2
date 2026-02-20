@@ -1,0 +1,184 @@
+[
+  {
+    "name": "starpass-bastion",
+    "id": "i-054c1b2fa1c9138a2",
+    "state": "running",
+    "instance_type": "t2.nano",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-public-general-a / subnet-00e65ff07a3a79023",
+    "public_ip": "13.124.151.87",
+    "private_ip": "172.20.0.5",
+    "security_group": "starpass-bastion / sg-01cb2c501938ed0e6, Zabbix / sg-043e09614a44c4048",
+    "iam_role": "EC2-Bastion",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-c10fa6af",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0a0f77941275184b2",
+        "volume_type": "gp2",
+        "volume_size": 15
+      }
+    ],
+    "launch_time": "2025-08-28T04:02:50+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "starpass-was-00",
+    "id": "i-015563f5568bbc28f",
+    "state": "running",
+    "instance_type": "t3a.medium",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-was-a / subnet-01ab087db1ecc6748",
+    "public_ip": "-",
+    "private_ip": "172.20.10.117",
+    "security_group": "starpass-was / sg-06f2620c6de5e4e69, Zabbix / sg-043e09614a44c4048",
+    "iam_role": "EC2-Was",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-0d6c3897cedf6e90c",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0516b5538e91f7f73",
+        "volume_type": "gp2",
+        "volume_size": 128
+      }
+    ],
+    "launch_time": "2025-08-29T04:59:16+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "starpass-web-00-new",
+    "id": "i-0321d6fee9a0074d8",
+    "state": "running",
+    "instance_type": "t3a.micro",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-web-a / subnet-0438103eee8b13fad",
+    "public_ip": "-",
+    "private_ip": "172.20.5.1",
+    "security_group": "starpass-web / sg-0b9099b6d2f94fa59, Zabbix / sg-043e09614a44c4048",
+    "iam_role": "EC2-Web",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-0f66bf23ed74d9284",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0c21cff8db6882fe6",
+        "volume_type": "gp3",
+        "volume_size": 128
+      }
+    ],
+    "launch_time": "2025-08-28T05:48:56+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "starpass-admin-a-private",
+    "id": "i-05073d3c2fca10a6a",
+    "state": "running",
+    "instance_type": "m5.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-admin-a / subnet-0062cdcb875bdc470",
+    "public_ip": "-",
+    "private_ip": "172.20.17.56",
+    "security_group": "starpass-admin / sg-01cac86f6dd63bce7",
+    "iam_role": "EC2-Admin",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-094fcbc403ae3891a",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-051bba12cbd0408d9",
+        "volume_type": "gp2",
+        "volume_size": 128
+      }
+    ],
+    "launch_time": "2025-09-15T23:56:50+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "starpass-admin-c-private",
+    "id": "i-04e277f8f7eefd6f1",
+    "state": "running",
+    "instance_type": "m5.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-admin-c / subnet-032c049d61632e828",
+    "public_ip": "-",
+    "private_ip": "172.20.17.218",
+    "security_group": "starpass-admin / sg-01cac86f6dd63bce7",
+    "iam_role": "EC2-Admin",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-01b50485d1ef7ebec",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-04272a8c2cfbb9755",
+        "volume_type": "gp3",
+        "volume_size": 128
+      }
+    ],
+    "launch_time": "2025-09-16T00:03:50+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "starpass-web-asg",
+    "id": "i-0e5ae530e9154f69c",
+    "state": "running",
+    "instance_type": "t3a.micro",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-web-a / subnet-0438103eee8b13fad",
+    "public_ip": "-",
+    "private_ip": "172.20.5.101",
+    "security_group": "starpass-web / sg-0b9099b6d2f94fa59, Zabbix / sg-043e09614a44c4048",
+    "iam_role": "EC2-Web",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-009416f33c91f874b",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-00f5e40d845fba38c",
+        "volume_type": "gp3",
+        "volume_size": 128
+      }
+    ],
+    "launch_time": "2025-11-11T08:40:14+00:00",
+    "detailed_monitoring": "Enabled"
+  },
+  {
+    "name": "starpass-was-asg",
+    "id": "i-0677544406645b574",
+    "state": "running",
+    "instance_type": "t3a.medium",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-was-c / subnet-0e31c75aa710b676b",
+    "public_ip": "-",
+    "private_ip": "172.20.12.222",
+    "security_group": "starpass-was / sg-06f2620c6de5e4e69, Zabbix / sg-043e09614a44c4048",
+    "iam_role": "EC2-Was",
+    "key_pair": "rowem-starpass",
+    "ami_id": "ami-04b49131b4954ef7e",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0d82fa0635b9fb5e0",
+        "volume_type": "gp2",
+        "volume_size": 128
+      }
+    ],
+    "launch_time": "2025-12-31T01:04:17+00:00",
+    "detailed_monitoring": "Enabled"
+  }
+]

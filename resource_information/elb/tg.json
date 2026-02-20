@@ -1,0 +1,66 @@
+[
+    {
+        "name": "starpass-was-target-group",
+        "protocol_port": "HTTP:80",
+        "target_type": "instance",
+        "targets": [
+            {
+                "id": "starpass-ec2 / i-01234567890123456",
+                "availability_zone": "ap-northeast-2a"
+            },
+            {
+                "id": "starpass-ec2-2 / i-01234567890123456",
+                "availability_zone": "ap-northeast-2c"
+            }
+        ],
+        "health_check": "HTTP:80 '/health' (200 OK)",
+        "stickiness": "Disabled",
+        "region": "ap-northeast-2"
+    },
+    {
+        "name": "starpass-was-target-group-2",
+        "protocol_port": "TCP:443",
+        "target_type": "ip",
+        "targets": [
+            {
+                "ip": "118.37.116.217",
+                "availability_zone": "ap-northeast-2a"
+            },
+            {
+                "ip": "118.37.116.217",
+                "availability_zone": "ap-northeast-2c"
+            }
+        ],
+        "health_check": "HTTP:80 '/' (200 OK)",
+        "stickiness": "Disabled",
+        "region": "ap-northeast-2"
+    },
+    {
+        "name": "starpass-was-target-group-3",
+        "protocol_port": "http:443",
+        "target_type": "alb",
+        "targets": [
+            {
+                "id": "starpass-alb",
+                "availability_zone": "-"
+            }
+        ],
+        "health_check": "HTTP:80 '/' (200 OK)",
+        "stickiness": "Enabled",
+        "region": "ap-northeast-2"
+    },
+    {
+        "name": "starpass-was-target-group-4",
+        "protocol_port": "http:443",
+        "target_type": "lambda",
+        "targets": [
+            {
+                "id": "starpass-lambda",
+                "availability_zone": "-"
+            }
+        ],
+        "health_check": "TCP:443 (200 OK)",
+        "stickiness": "Disabled",
+        "region": "ap-northeast-2"
+    }
+]

@@ -1,0 +1,32 @@
+[
+  {
+    "name": "-",
+    "id": "vpc-db320ba0",
+    "cidr": "172.31.0.0/16",
+    "region": "us-east-1"
+  },
+  {
+    "name": "starpass-vpc",
+    "id": "vpc-0b4163a5f741002f8",
+    "cidr": "172.20.0.0/16",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "search-vpc",
+    "id": "vpc-28fdcd40",
+    "cidr": "172.31.0.0/16",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "dev-starpass-vpc",
+    "id": "vpc-0c97542ca69427915",
+    "cidr": "172.30.0.0/16",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-2-vpc",
+    "id": "vpc-09746a63ed0f89e06",
+    "cidr": "172.21.0.0/16",
+    "region": "ap-northeast-2"
+  }
+]

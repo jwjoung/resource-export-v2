@@ -1,0 +1,32 @@
+[
+  {
+    "name": "-",
+    "id": "vpc-05aea627f0603de24",
+    "cidr": "172.31.0.0/16",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "eks-checklist",
+    "id": "vpc-07987fa71830be3a2",
+    "cidr": "10.20.0.0/16",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "id": "vpc-0ec4995da8b22cfc0",
+    "cidr": "10.0.0.0/16",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "id": "vpc-0c644e0821823a638",
+    "cidr": "172.31.0.0/16",
+    "region": "us-east-1"
+  },
+  {
+    "name": "joung-ue1-vpc",
+    "id": "vpc-056268106ae182ad6",
+    "cidr": "10.0.0.0/16",
+    "region": "us-east-1"
+  }
+]

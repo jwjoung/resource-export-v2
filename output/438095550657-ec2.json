@@ -1,0 +1,158 @@
+[
+  {
+    "name": "kumho-middleware-kts",
+    "id": "i-0f3e26a722b3f1a30",
+    "state": "running",
+    "instance_type": "c5a.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "subnet_info": "Kumho-middleware-pri-a / subnet-05aa1c8141ba122bd",
+    "public_ip": "-",
+    "private_ip": "10.240.8.83",
+    "security_group": "kumho-middleware-kts-SG / sg-00e1e98e5006ddf99",
+    "iam_role": "kumho-middleware-kts-role",
+    "key_pair": "kumho-middleware",
+    "ami_id": "ami-0092e0c93f74c293a",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0b9b7684dbbc8ad0e",
+        "volume_type": "gp3",
+        "volume_size": 256
+      }
+    ],
+    "launch_time": "2026-02-04T06:19:58+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "kumho-middleware-dbsafer",
+    "id": "i-0f659cf979e65425e",
+    "state": "running",
+    "instance_type": "m6g.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "subnet_info": "Kumho-middleware-pri-a / subnet-05aa1c8141ba122bd",
+    "public_ip": "-",
+    "private_ip": "10.240.8.79",
+    "security_group": "kumho-middleware-dbsafer-SG / sg-013f1450c4aefc82e",
+    "iam_role": "kumho-middleware-dbsafer-role",
+    "key_pair": "kumho-middleware",
+    "ami_id": "ami-04c709b366a0946ef",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-00f59ac61b5c6629d",
+        "volume_type": "gp3",
+        "volume_size": 512
+      }
+    ],
+    "launch_time": "2026-02-04T06:22:44+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "kumho-middleware-common",
+    "id": "i-067380e7d13cd958c",
+    "state": "running",
+    "instance_type": "c5a.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "subnet_info": "Kumho-middleware-pri-a / subnet-05aa1c8141ba122bd",
+    "public_ip": "-",
+    "private_ip": "10.240.8.85",
+    "security_group": "kumho-middleware-common-SG / sg-0e0c37240d9e3923b",
+    "iam_role": "kumho-middleware-common-role",
+    "key_pair": "kumho-middleware",
+    "ami_id": "ami-0092e0c93f74c293a",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0c72467015eec018a",
+        "volume_type": "gp3",
+        "volume_size": 256
+      }
+    ],
+    "launch_time": "2026-02-04T06:17:49+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "kumho-middleware-admin",
+    "id": "i-0f64a0b3f410bde2f",
+    "state": "running",
+    "instance_type": "c5a.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "subnet_info": "Kumho-middleware-pri-a / subnet-05aa1c8141ba122bd",
+    "public_ip": "-",
+    "private_ip": "10.240.8.80",
+    "security_group": "kumho-middleware-admin-SG / sg-0efef679eec1c0505",
+    "iam_role": "kumho-middleware-admin-role",
+    "key_pair": "kumho-middleware",
+    "ami_id": "ami-0092e0c93f74c293a",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0dbfa959eba54f8a5",
+        "volume_type": "gp3",
+        "volume_size": 256
+      }
+    ],
+    "launch_time": "2026-02-04T06:20:43+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "kumho-middleware-bastion",
+    "id": "i-075db232a3541886b",
+    "state": "running",
+    "instance_type": "t3.micro",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "subnet_info": "Kumho-middleware-pub-a / subnet-0ad48e99873f51641",
+    "public_ip": "3.37.231.234",
+    "private_ip": "10.240.8.24",
+    "security_group": "kumho-middleware-bastion-SG / sg-01891731b6bcb4441",
+    "iam_role": "kumho-middleware-bastion-role",
+    "key_pair": "kumho-middleware",
+    "ami_id": "ami-0092e0c93f74c293a",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0c8c72266bda73997",
+        "volume_type": "gp3",
+        "volume_size": 10
+      }
+    ],
+    "launch_time": "2026-02-04T06:24:12+00:00",
+    "detailed_monitoring": "Disabled"
+  },
+  {
+    "name": "kumho-middleware-tirepro",
+    "id": "i-035f8819c68f5dd9a",
+    "state": "running",
+    "instance_type": "c5a.xlarge",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "subnet_info": "Kumho-middleware-pri-a / subnet-05aa1c8141ba122bd",
+    "public_ip": "-",
+    "private_ip": "10.240.8.94",
+    "security_group": "kumho-middleware-tirepro-SG / sg-00dc4f36a0424c246",
+    "iam_role": "kumho-middleware-tirepro-role",
+    "key_pair": "kumho-middleware",
+    "ami_id": "ami-0092e0c93f74c293a",
+    "platform": "Linux/UNIX",
+    "volumes": [
+      {
+        "volume_id": "vol-0ad8e55c5843ba3c6",
+        "volume_type": "gp3",
+        "volume_size": 256
+      }
+    ],
+    "launch_time": "2026-02-04T06:18:58+00:00",
+    "detailed_monitoring": "Disabled"
+  }
+]

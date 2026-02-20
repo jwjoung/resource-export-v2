@@ -1,0 +1,254 @@
+AWSTemplateFormatVersion: '2010-09-09'
+Transform: AWS::Serverless-2016-10-31
+Description: Resource Export V2 - AWS 리소스 추출 시스템
+
+# =============================================================================
+# Parameters
+# =============================================================================
+Parameters:
+  Environment:
+    Type: String
+    Default: dev
+    AllowedValues:
+      - dev
+      - staging
+      - prod
+    Description: 배포 환경
+
+  SlackSigningSecret:
+    Type: String
+    NoEcho: true
+    Description: Slack Signing Secret
+
+  SlackBotToken:
+    Type: String
+    NoEcho: true
+    Description: Slack Bot Token (xoxb-...)
+
+  FitcloudApiUrl:
+    Type: String
+    Description: Fitcloud API URL
+
+  FitcloudApiKey:
+    Type: String
+    NoEcho: true
+    Description: Fitcloud API Key
+
+  CrossAccountStsLambdaArn:
+    Type: String
+    Default: arn:aws:lambda:ap-northeast-2:896282668103:function:crossaccount-sts-api
+    Description: Cross Account STS Lambda ARN
+
+  CrossAccountUserAccessKeyParam:
+    Type: String
+    Default: /resource-export/cross-account/user/access-key
+    Description: Parameter Store key for Cross Account User Access Key
+
+  CrossAccountUserSecretKeyParam:
+    Type: String
+    Default: /resource-export/cross-account/user/secret-key
+    Description: Parameter Store key for Cross Account User Secret Key
+
+  CrossAccountRoleArnParam:
+    Type: String
+    Default: /resource-export/cross-account/role/arn
+    Description: Parameter Store key for Cross Account Role ARN
+
+  CrossAccountRoleExternalIdParam:
+    Type: String
+    Default: /resource-export/cross-account/role/external-id
+    Description: Parameter Store key for Cross Account Role External ID
+
+# =============================================================================
+# Globals
+# =============================================================================
+Globals:
+  Function:
+    Runtime: python3.12
+    Architectures:
+      - arm64
+    Timeout: 30
+    MemorySize: 256
+    Environment:
+      Variables:
+        ENVIRONMENT: !Ref Environment
+        LOG_LEVEL: INFO
+        SLACK_BOT_TOKEN: !Ref SlackBotToken
+        FITCLOUD_API_URL: !Ref FitcloudApiUrl
+        FITCLOUD_API_KEY: !Ref FitcloudApiKey
+        AWS_DEFAULT_REGION: ap-northeast-2
+
+# =============================================================================
+# Resources
+# =============================================================================
+Resources:
+  # ---------------------------------------------------------------------------
+  # Shared Lambda Layer
+  # ---------------------------------------------------------------------------
+  SharedLayer:
+    Type: AWS::Serverless::LayerVersion
+    Properties:
+      LayerName: !Sub resource-export-shared-${Environment}
+      Description: 공유 모듈 레이어
+      ContentUri: shared/
+      CompatibleRuntimes:
+        - python3.12
+      RetentionPolicy: Delete
+    Metadata:
+      BuildMethod: python3.12
+
+  # ---------------------------------------------------------------------------
+  # Slack Handler Lambda
+  # ---------------------------------------------------------------------------
+  SlackHandlerFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: !Sub resource-export-slack-handler-${Environment}
+      Description: Slack 이벤트를 수신하고 처리하는 Lambda
+      CodeUri: lambdas/slack_handler/
+      Handler: handler.lambda_handler
+      Timeout: 10  # Slack 타임아웃(3초) 고려하여 짧게 설정
+      MemorySize: 256
+      Layers:
+        - !Ref SharedLayer
+      Environment:
+        Variables:
+          SLACK_SIGNING_SECRET: !Ref SlackSigningSecret
+          PROCESSOR_LAMBDA_NAME: !Ref ResourceProcessorFunction
+      Policies:
+        - LambdaInvokePolicy:
+            FunctionName: !Ref ResourceProcessorFunction
+      Events:
+        SlackApi:
+          Type: Api
+          Properties:
+            RestApiId: !Ref ApiGateway
+            Path: /slack/events
+            Method: POST
+
+  # ---------------------------------------------------------------------------
+  # Resource Processor Lambda
+  # ---------------------------------------------------------------------------
+  ResourceProcessorFunction:
+    Type: AWS::Serverless::Function
+    Properties:
+      FunctionName: !Sub resource-export-processor-${Environment}
+      Description: AWS 리소스를 조회하고 처리하는 Lambda
+      CodeUri: lambdas/resource_processor/
+      Handler: handler.lambda_handler
+      Timeout: 300  # 5분 (리소스 조회에 시간 소요)
+      MemorySize: 512
+      Layers:
+        - !Ref SharedLayer
+      Environment:
+        Variables:
+          CROSS_ACCOUNT_STS_LAMBDA_ARN: !Ref CrossAccountStsLambdaArn
+          CROSS_ACCOUNT_USER_ACCESS_KEY_PARAM: !Ref CrossAccountUserAccessKeyParam
+          CROSS_ACCOUNT_USER_SECRET_KEY_PARAM: !Ref CrossAccountUserSecretKeyParam
+          CROSS_ACCOUNT_ROLE_ARN_PARAM: !Ref CrossAccountRoleArnParam
+          CROSS_ACCOUNT_ROLE_EXTERNAL_ID_PARAM: !Ref CrossAccountRoleExternalIdParam
+      Policies:
+        - Version: '2012-10-17'
+          Statement:
+            # CloudWatch Logs
+            - Effect: Allow
+              Action:
+                - logs:CreateLogGroup
+                - logs:CreateLogStream
+                - logs:PutLogEvents
+              Resource: '*'
+            
+            # Cross Account STS Lambda 호출
+            - Effect: Allow
+              Action:
+                - lambda:InvokeFunction
+              Resource: !Ref CrossAccountStsLambdaArn
+            
+            # Parameter Store 읽기 (Cross Account 자격 증명)
+            - Effect: Allow
+              Action:
+                - ssm:GetParameter
+                - ssm:GetParameters
+              Resource:
+                - !Sub arn:aws:ssm:${AWS::Region}:${AWS::AccountId}:parameter/resource-export/*
+            
+            # KMS 복호화 (Lambda 응답 복호화, SSM SecureString)
+            - Effect: Allow
+              Action:
+                - kms:Decrypt
+              Resource: '*'
+            
+            # Assume Role 권한 (Cross Account)
+            - Effect: Allow
+              Action:
+                - sts:AssumeRole
+              Resource: '*'
+            
+            # Bedrock API 호출
+            - Effect: Allow
+              Action:
+                - bedrock:InvokeModel
+                - bedrock:InvokeModelWithResponseStream
+              Resource: '*'
+            
+            # CloudTrail 이벤트 조회 (특정 날짜 이후 생성된 리소스 필터링)
+            - Effect: Allow
+              Action:
+                - cloudtrail:LookupEvents
+              Resource: '*'
+            
+            # 읽기 전용 AWS 리소스 조회 (대상 계정에서 수행되므로 본 계정에서는 불필요할 수 있음)
+            - Effect: Allow
+              Action:
+                - ec2:Describe*
+                - rds:Describe*
+                - s3:List*
+                - s3:GetBucket*
+                - lambda:List*
+                - lambda:Get*
+                - iam:List*
+                - iam:Get*
+                - cloudwatch:Describe*
+                - cloudwatch:Get*
+                - cloudwatch:List*
+                - elasticloadbalancing:Describe*
+                - autoscaling:Describe*
+                - dynamodb:Describe*
+                - dynamodb:List*
+                - sns:List*
+                - sns:Get*
+                - sqs:List*
+                - sqs:Get*
+                - ecs:Describe*
+                - ecs:List*
+                - eks:Describe*
+                - eks:List*
+              Resource: '*'
+
+  # ---------------------------------------------------------------------------
+  # API Gateway
+  # ---------------------------------------------------------------------------
+  ApiGateway:
+    Type: AWS::Serverless::Api
+    Properties:
+      Name: !Sub resource-export-api-${Environment}
+      StageName: !Ref Environment
+      Description: Resource Export V2 API
+      EndpointConfiguration:
+        Type: REGIONAL
+
+# =============================================================================
+# Outputs
+# =============================================================================
+Outputs:
+  SlackEventsUrl:
+    Description: Slack Events API URL (Slash Commands, Interactivity, Events)
+    Value: !Sub https://${ApiGateway}.execute-api.${AWS::Region}.amazonaws.com/${Environment}/slack/events
+  
+  SlackHandlerFunctionArn:
+    Description: Slack Handler Lambda ARN
+    Value: !GetAtt SlackHandlerFunction.Arn
+  
+  ResourceProcessorFunctionArn:
+    Description: Resource Processor Lambda ARN
+    Value: !GetAtt ResourceProcessorFunction.Arn

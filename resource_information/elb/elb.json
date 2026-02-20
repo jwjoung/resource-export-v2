@@ -1,0 +1,76 @@
+[
+    {
+        "name": "starpass-internal-elb-was",
+        "type": "application",
+        "scheme": "internal",
+        "region": "ap-northeast-2",
+        "availability_zone": "ap-northeast-2a, ap-northeast-2c",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "subnet_info": "starpass-subnet / subnet-0c8456e32ea9471ae, starpass-subnet2 / subnet-0c8456e32ea9471ae",
+        "security_group": "starpass-admin-sg / sg-01cac86f6dd63bce7, starpass-was-sg / sg-01bac86f3dd83bce7",
+        "listeners": [
+            {
+                "protocol": "HTTP",
+                "port": "80",
+                "rules": [
+                    {
+                        "priority": "default",
+                        "conditions": "-",
+                        "action": "Forward to starpass-was-target-group(50%), Forward to starpass-was-target-group-2(50%)"
+                    },
+                    {
+                        "priority": "10",
+                        "conditions": "path: '/was/*' or path: '/was' or path: '/was/', AND host: 'starpass-was.example.com'",
+                        "action": "Redirect 443 Port (HTTPS)"
+                    },
+                    {
+                        "priority": "20",
+                        "conditions": "path: '/web/*' or path: '/web'",
+                        "action": "Redirect https://www.starpass.com:8080/web?referer=http://www.starpass.com"
+                    },
+                    {
+                        "priority": "30",
+                        "conditions": "path: '/forbidden'",
+                        "action": "Fixed response 403"
+                    }
+                ]
+            },
+            {
+                "protocol": "HTTPS",
+                "port": "443",
+                "rules": [
+                    {
+                        "priority": "default",
+                        "conditions": "-",
+                        "action": "Forward to starpass-was-target-group(100%)"
+                    }
+                ]
+            }
+        ],
+        "access_logs": "Enabled, s3://starpass-was-access-logs"
+    },
+    {
+        "name": "starpass-external-nlb-was",
+        "type": "network",
+        "scheme": "internet-facing",
+        "region": "ap-northeast-2",
+        "availability_zone": "ap-northeast-2a, ap-northeast-2c",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "subnet_info": "starpass-subnet / subnet-0c8456e32ea9471ae, starpass-subnet2 / subnet-0c8456e32ea9471ae",
+        "security_group": "starpass-admin-sg / sg-01cac86f6dd63bce7, starpass-was-sg / sg-01bac86f3dd83bce7",
+        "listeners": [
+            {
+                "protocol": "TCP",
+                "port": "80",
+                "rules": [
+                    {
+                        "priority": "default",
+                        "conditions": "-",
+                        "action": "Forward to starpass-was-target-group(100%)"
+                    }
+                ]
+            }
+        ],
+        "access_logs": "Disabled"
+    }
+]

@@ -1,0 +1,20 @@
+[
+    {
+        "name": "starpass-subnet",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "id": "subnet-0c8456e32ea9471ae",
+        "cidr": "192.168.128.0/18",
+        "subnet_type": "public",
+        "region": "ap-northeast-2",
+        "availability_zone": "ap-northeast-2a"
+    },
+    {
+        "name": "starpass-subnet2",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "id": "subnet-0c8456e32ea9471ae",
+        "cidr": "192.168.128.0/18",
+        "subnet_type": "private",
+        "region": "ap-northeast-2",
+        "availability_zone": "ap-northeast-2c"
+    }
+]

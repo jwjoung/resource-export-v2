@@ -1,0 +1,190 @@
+[
+  {
+    "name": "starpass-external-elb-web",
+    "type": "application",
+    "scheme": "internet-facing",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a, ap-northeast-2c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-public-external-elb-web-a / subnet-0cd76f7dfe950b0d5, starpass-public-external-elb-web-c / subnet-0f4afda2301ff4610",
+    "security_group": "sg-0c23f37bb4b3052bf",
+    "listeners": [
+      {
+        "protocol": "HTTPS",
+        "port": "443",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Forward to starpass-web(1%)"
+          }
+        ]
+      },
+      {
+        "protocol": "HTTP",
+        "port": "80",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Redirect https://#{host}:443/#{path}"
+          }
+        ]
+      }
+    ],
+    "access_logs": "Enabled, s3://external-elb-web-log"
+  },
+  {
+    "name": "starpass-internal-elb-was",
+    "type": "application",
+    "scheme": "internal",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c, ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-internal-elb-was-c / subnet-00b163f21e89d9475, starpass-private-internal-elb-was-a / subnet-08d86cdb561b1ec47",
+    "security_group": "sg-05fc70919cf00b468",
+    "listeners": [
+      {
+        "protocol": "HTTP",
+        "port": "8080",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Forward to starpass-was(1%)"
+          }
+        ]
+      }
+    ],
+    "access_logs": "Enabled, s3://internal-elb-was-log"
+  },
+  {
+    "name": "starpass-elb-admin",
+    "type": "application",
+    "scheme": "internet-facing",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a, ap-northeast-2c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-public-elb-admin-a / subnet-05c3eb91cf1751677, starpass-public-elb-admin-c / subnet-07cdbd51f796635e0",
+    "security_group": "sg-0e1e9f5282b9ae6f8",
+    "listeners": [
+      {
+        "protocol": "HTTP",
+        "port": "80",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Redirect https://#{host}:443/#{path}"
+          }
+        ]
+      },
+      {
+        "protocol": "HTTPS",
+        "port": "443",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Forward to starpass-admin(1%)"
+          }
+        ]
+      }
+    ],
+    "access_logs": "Enabled, s3://starpass-elb-admin-access-log"
+  },
+  {
+    "name": "sp-ecs-ext-alb-hp",
+    "type": "application",
+    "scheme": "internet-facing",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c, ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starplanet-public-external-elb-web-c / subnet-0b08982dba89070b0, starplanet-public-external-elb-web-a / subnet-0e6c3c00b979baeea",
+    "security_group": "sg-0c5e1de3b43bf2f51",
+    "listeners": [
+      {
+        "protocol": "HTTP",
+        "port": "80",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Redirect https://#{host}:443/#{path}"
+          }
+        ]
+      },
+      {
+        "protocol": "HTTPS",
+        "port": "443",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Forward to sp-ecs-ext-alb-hp-tg-1(1%)"
+          }
+        ]
+      }
+    ],
+    "access_logs": "Disabled"
+  },
+  {
+    "name": "sp-ecs-int-alb-be-sp-api",
+    "type": "application",
+    "scheme": "internal",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a, ap-northeast-2c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starpass-private-internal-elb-was-a / subnet-08d86cdb561b1ec47, starplanet-private-Internal-elb-was-c / subnet-0cdf0bb33167be095",
+    "security_group": "sg-08b44b19112afad0c",
+    "listeners": [
+      {
+        "protocol": "HTTP",
+        "port": "8083",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Forward to sp-ecs-int-alb-be-sp-api-tg-1(1%)"
+          }
+        ]
+      }
+    ],
+    "access_logs": "Disabled"
+  },
+  {
+    "name": "sp-ecs-ext-alb-fe-sp",
+    "type": "application",
+    "scheme": "internet-facing",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c, ap-northeast-2a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "subnet_info": "starplanet-public-external-elb-web-c / subnet-0b08982dba89070b0, starplanet-public-external-elb-web-a / subnet-0e6c3c00b979baeea",
+    "security_group": "sg-0f665a0be2b5bfc75",
+    "listeners": [
+      {
+        "protocol": "HTTPS",
+        "port": "443",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Forward to sp-ecs-ext-alb-fe-sp-tg-1(1%)"
+          }
+        ]
+      },
+      {
+        "protocol": "HTTP",
+        "port": "80",
+        "rules": [
+          {
+            "priority": "default",
+            "conditions": "-",
+            "action": "Redirect https://#{host}:443/#{path}"
+          }
+        ]
+      }
+    ],
+    "access_logs": "Disabled"
+  }
+]

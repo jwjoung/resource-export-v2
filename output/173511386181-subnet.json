@@ -1,0 +1,488 @@
+[
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "subnet-a41c88ab",
+    "cidr": "172.31.48.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1f"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "subnet-d05dd79a",
+    "cidr": "172.31.16.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1b"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "subnet-5dd21273",
+    "cidr": "172.31.80.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1a"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "subnet-b414dad3",
+    "cidr": "172.31.0.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1d"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "subnet-107c622f",
+    "cidr": "172.31.64.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1e"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-db320ba0",
+    "id": "subnet-e28e48be",
+    "cidr": "172.31.32.0/20",
+    "subnet_type": "private",
+    "region": "us-east-1",
+    "availability_zone": "us-east-1c"
+  },
+  {
+    "name": "starpass-private-rds-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0391861d786711ec2",
+    "cidr": "172.20.15.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "search-pri-rds-2c",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "subnet-068be15179646b7ae",
+    "cidr": "172.31.110.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-public-external-elb-web-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0f4afda2301ff4610",
+    "cidr": "172.20.3.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-private-web-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0438103eee8b13fad",
+    "cidr": "172.20.4.0/23",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starplanet-private-web-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0fc71bb4de59f87fb",
+    "cidr": "172.20.20.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "dev-starpass-public-web-was-a",
+    "vpc_info": "dev-starpass-vpc / vpc-0c97542ca69427915",
+    "id": "subnet-0944b001957ed6b84",
+    "cidr": "172.30.1.0/25",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "search-pub-2a",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "subnet-09d30684709f00fe2",
+    "cidr": "172.31.0.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-2-private-subnet-was-2a",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-0d91b33520e65d24d",
+    "cidr": "172.21.11.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-2-private-subnet-rds-2c",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-03237f8537ef95d3f",
+    "cidr": "172.21.14.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "search-pri-2c",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "subnet-0f8f1fcc66d2ccbd3",
+    "cidr": "172.31.30.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starplanet-private-Internal-elb-was-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0cdf0bb33167be095",
+    "cidr": "172.20.21.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-2-public-subnet-bastion-2c",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-011d933fdeb4581f0",
+    "cidr": "172.21.4.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starplanet-private-was-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-04d4051b799dfccd5",
+    "cidr": "172.20.22.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-internal-elb-was-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-08d86cdb561b1ec47",
+    "cidr": "172.20.8.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-2-public-subnet-elb-2c",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-0449ea8ba7db2d7a5",
+    "cidr": "172.21.6.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starplanet-private-was-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0d2897c83257b510a",
+    "cidr": "172.20.22.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starplanet-private-docdsb-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0e4c2a74d8a173747",
+    "cidr": "172.20.23.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "search-pub-2c",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "subnet-0573c35d6bb54a5c4",
+    "cidr": "172.31.10.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-2-public-subnet-nat-2c",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-0b0ff511221e25f87",
+    "cidr": "172.21.2.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-2-private-subnet-was-2c",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-0cb138bfffd183307",
+    "cidr": "172.21.12.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-public-general-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-00e65ff07a3a79023",
+    "cidr": "172.20.0.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starplanet-private-Internal-elb-was-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-007cb1266b919eafc",
+    "cidr": "172.20.21.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-web-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0dba1de496aa77fb4",
+    "cidr": "172.20.6.0/23",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starplanet-public-external-elb-web-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0e6c3c00b979baeea",
+    "cidr": "172.20.19.0/25",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-redis-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0f0053330c6a64dc4",
+    "cidr": "172.20.14.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "search-pri-2a",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "subnet-0c9ffe4fa22795ddc",
+    "cidr": "172.31.20.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-admin-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0062cdcb875bdc470",
+    "cidr": "172.20.17.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-rds-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-062b4c0ed67b5f1e8",
+    "cidr": "172.20.15.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-private-was-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0e31c75aa710b676b",
+    "cidr": "172.20.12.0/23",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-public-elb-admin-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-07cdbd51f796635e0",
+    "cidr": "172.20.16.128/25",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starplanet-public-external-elb-web-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0b08982dba89070b0",
+    "cidr": "172.20.19.128/25",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "dev-starpass-public-general-a",
+    "vpc_info": "dev-starpass-vpc / vpc-0c97542ca69427915",
+    "id": "subnet-03c35c4d8aaef7d3c",
+    "cidr": "172.30.0.0/25",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "search-pri-rds-2a",
+    "vpc_info": "search-vpc / vpc-28fdcd40",
+    "id": "subnet-02dc3c24337f5940b",
+    "cidr": "172.31.100.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-rds-admin-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-02a021f5288730c8d",
+    "cidr": "172.20.18.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-redis-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-00443a091f0bab532",
+    "cidr": "172.20.14.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-rds-admin-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-059c816ebf7f480f8",
+    "cidr": "172.20.18.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-private-internal-elb-was-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-00b163f21e89d9475",
+    "cidr": "172.20.9.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-public-elb-admin-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-05c3eb91cf1751677",
+    "cidr": "172.20.16.0/25",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starplanet-private-web-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-03cece0a7fcb7b381",
+    "cidr": "172.20.20.0/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starplanet-private-docdsb-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0bf751f291720b427",
+    "cidr": "172.20.23.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-2-public-subnet-elb-2a",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-07e7dda67986fae17",
+    "cidr": "172.21.5.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-2-public-subnet-bastion-2a",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-065de061279dedf13",
+    "cidr": "172.21.3.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-2-public-subnet-nat-2a",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-0cdd386b3b485ef2b",
+    "cidr": "172.21.1.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-admin-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-032c049d61632e828",
+    "cidr": "172.20.17.128/25",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-2-private-subnet-rds-2a",
+    "vpc_info": "starpass-2-vpc / vpc-09746a63ed0f89e06",
+    "id": "subnet-03b688e0fbb52e9b0",
+    "cidr": "172.21.13.0/24",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-public-general-c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-02d7a3b9321da7990",
+    "cidr": "172.20.1.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2c"
+  },
+  {
+    "name": "starpass-public-external-elb-web-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-0cd76f7dfe950b0d5",
+    "cidr": "172.20.2.0/24",
+    "subnet_type": "public",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  },
+  {
+    "name": "starpass-private-was-a",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "id": "subnet-01ab087db1ecc6748",
+    "cidr": "172.20.10.0/23",
+    "subnet_type": "private",
+    "region": "ap-northeast-2",
+    "availability_zone": "ap-northeast-2a"
+  }
+]

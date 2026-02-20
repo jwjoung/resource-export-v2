@@ -1,0 +1,142 @@
+[
+  {
+    "name": "launch-wizard-3",
+    "id": "sg-0477f1ed810c35d32",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "0 - 65535",
+        "sources": [
+          {
+            "source": "211.207.110.127/32",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "8080",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "8000",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "58.239.25.4/32",
+            "description": "-"
+          },
+          {
+            "source": "1.242.57.180/32",
+            "description": "-"
+          },
+          {
+            "source": "211.207.110.127/32",
+            "description": "-"
+          },
+          {
+            "source": "pl-00ec8fd779e5b4175",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "8880",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "udp",
+        "port_range": "25565",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "launch-wizard-4",
+    "id": "sg-0e392e67026291241",
+    "vpc_info": "- / vpc-05aea627f0603de24",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "22",
+        "sources": [
+          {
+            "source": "211.207.110.127/32",
+            "description": "-"
+          },
+          {
+            "source": "pl-00ec8fd779e5b4175",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "25565",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "q-workshop15-SecurityGroup-TvfId7EIHj89",
+    "id": "sg-089067e0cc786ef91",
+    "vpc_info": "- / vpc-0ec4995da8b22cfc0",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "pl-22a6434b",
+            "description": "Allow HTTP from CloudFront"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  }
+]

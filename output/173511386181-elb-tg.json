@@ -1,0 +1,106 @@
+[
+  {
+    "name": "sp-ecs-ext-alb-fe-sp-tg-1",
+    "protocol_port": "HTTP:80",
+    "target_type": "ip",
+    "targets": [
+      {
+        "target": "172.20.20.181",
+        "availability_zone": "ap-northeast-2c"
+      },
+      {
+        "target": "172.20.20.6",
+        "availability_zone": "ap-northeast-2a"
+      }
+    ],
+    "health_check": "HTTP:traffic-port '/' (200 OK)",
+    "stickiness": "Disabled",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "sp-ecs-ext-alb-hp-tg-1",
+    "protocol_port": "HTTP:80",
+    "target_type": "ip",
+    "targets": [
+      {
+        "target": "172.20.20.81",
+        "availability_zone": "ap-northeast-2a"
+      }
+    ],
+    "health_check": "HTTP:traffic-port '/' (200 OK)",
+    "stickiness": "Disabled",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "sp-ecs-int-alb-be-sp-api-tg-1",
+    "protocol_port": "HTTP:8083",
+    "target_type": "ip",
+    "targets": [
+      {
+        "target": "172.20.22.235",
+        "availability_zone": "ap-northeast-2c"
+      },
+      {
+        "target": "172.20.22.80",
+        "availability_zone": "ap-northeast-2a"
+      }
+    ],
+    "health_check": "HTTP:traffic-port '/cmnt/cmn/retrieveHealthCheckInfo' (200 OK)",
+    "stickiness": "Disabled",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-admin",
+    "protocol_port": "HTTP:80",
+    "target_type": "instance",
+    "targets": [
+      {
+        "target": "i-04e277f8f7eefd6f1",
+        "availability_zone": "-"
+      },
+      {
+        "target": "i-05073d3c2fca10a6a",
+        "availability_zone": "-"
+      }
+    ],
+    "health_check": "HTTP:traffic-port '/' (200 OK)",
+    "stickiness": "Disabled",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-was",
+    "protocol_port": "HTTP:8080",
+    "target_type": "instance",
+    "targets": [
+      {
+        "target": "i-0677544406645b574",
+        "availability_zone": "-"
+      },
+      {
+        "target": "i-015563f5568bbc28f",
+        "availability_zone": "-"
+      }
+    ],
+    "health_check": "HTTP:traffic-port '/' (200 OK)",
+    "stickiness": "Disabled",
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-web",
+    "protocol_port": "HTTP:80",
+    "target_type": "instance",
+    "targets": [
+      {
+        "target": "i-0e5ae530e9154f69c",
+        "availability_zone": "-"
+      },
+      {
+        "target": "i-0321d6fee9a0074d8",
+        "availability_zone": "-"
+      }
+    ],
+    "health_check": "HTTP:traffic-port '/' (200 OK)",
+    "stickiness": "Disabled",
+    "region": "ap-northeast-2"
+  }
+]

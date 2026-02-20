@@ -1,0 +1,66 @@
+[
+  {
+    "name": "rtb-Kumho-middleware-pub",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "rtb-04813e89ebdeb2cb7",
+    "associate_subnet": "subnet-06c2dbe7e5a3abc26, subnet-0ad48e99873f51641",
+    "route": [
+      {
+        "destination": "10.240.8.0/24",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-04c4c0b31cda1d2e2"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "rtb-Kumho-middleware-pri",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "rtb-068d5fdda1337e235",
+    "associate_subnet": "subnet-05aa1c8141ba122bd, subnet-0fd6c60789f1b6d2c, subnet-0d98b9d825e491d06, subnet-07cde31508893283b",
+    "route": [
+      {
+        "destination": "10.240.8.0/24",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "nat-074f2ad4456a2193d"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "vpc_info": "- / vpc-0e01ec7dfdeae9b04",
+    "id": "rtb-0228f10f8db8a2979",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "172.31.0.0/16",
+        "target": "local"
+      },
+      {
+        "destination": "0.0.0.0/0",
+        "target": "igw-092dbd9c735674b3d"
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "-",
+    "vpc_info": "Kumho-middleware / vpc-094721476f1c5a63f",
+    "id": "rtb-059a2c209b6906718",
+    "associate_subnet": "Main RTB",
+    "route": [
+      {
+        "destination": "10.240.8.0/24",
+        "target": "local"
+      }
+    ],
+    "region": "ap-northeast-2"
+  }
+]

@@ -1,0 +1,32 @@
+[
+    {
+        "name": "starpass-route",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "id": "rtb-0c8d0e9926f0dc0dd",
+        "associate_subnet": "subnet-02c28a9cd8e4b4a51, subnet-0e1f66dba0b8f3458",
+        "route": [
+            {
+                "destination": "0.0.0.0/0",
+                "target": "igw-0c8d0e9926f0dc0dd"
+            },
+            {
+                "destination": "10.0.0.0/8",
+                "target": "local"
+            }
+        ],
+        "region": "ap-northeast-2"
+    },
+    {
+        "name": "starpass-route2",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "id": "rtb-0c8d0e9926f0dc0dd",
+        "associate_subnet": "MAIN RTB",
+        "route": [
+            {
+                "destination": "0.0.0.0/0",
+                "target": "nat-0c8d0e9926f0dc0dd"
+            }
+        ],
+        "region": "ap-northeast-2"
+    }
+]

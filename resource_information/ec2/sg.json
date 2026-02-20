@@ -1,0 +1,52 @@
+[
+    {
+        "name": "starpass-admin-sg",
+        "id": "sg-01cac86f6dd63bce7",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "inbound_rules": [
+            {
+                "protocol": "tcp",
+                "port_range": "22",
+                "sources": [
+                    {
+                        "source": "118.37.116.217/32",
+                        "description": "FROM starpass-bastion"
+                    },
+                    {
+                        "source": "sg-01cac86f6dd63bce7",
+                        "description": "FROM starpass-admin-sg"
+                    }
+                ]
+            },
+            {
+                "protocol": "tcp",
+                "port_range": "10050 - 10051",
+                "sources": [
+                    {
+                        "source": "118.37.116.217/32",
+                        "description": "FROM starpass-bastion"
+                    }
+                ]
+            }
+        ],
+        "region": "ap-northeast-2"
+    },
+    {
+        "name": "starpass-was-sg",
+        "id": "sg-01bac86f3dd83bce7",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "inbound_rules": [
+            {
+                "protocol": "tcp",
+                "port_range": "80",
+                "sources": [
+                    {
+                        "source": "118.37.116.217/32",
+                        "description": "FROM starpass-bastion"
+                    }
+                ]
+            }
+        ],
+        "region": "ap-northeast-2"
+    }
+]

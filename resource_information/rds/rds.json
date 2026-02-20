@@ -1,0 +1,24 @@
+[
+    {
+        "cluster_id": "fitcloud-dev-db-cluster",
+        "engine": "aurora-mysql",
+        "engine_version": "8.0.mysql_aurora.3.04.2",
+        "instances": [
+            {
+                "instance_id": "fitcloud-dev-db-instance",
+                "instance_type": "db.t3.medium",
+                "instance_role": "writer"
+            },
+            {
+                "instance_id": "fitcloud-dev-db-instance-2",
+                "instance_type": "db.t3.medium",
+                "instance_role": "reader"
+            },
+            {
+                "instance_id": "fitcloud-dev-db-instance-3",
+                "instance_type": "db.t3.medium",
+                "instance_role": "read replica"
+            }
+        ]
+    }
+]

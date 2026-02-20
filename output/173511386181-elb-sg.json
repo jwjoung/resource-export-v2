@@ -1,0 +1,170 @@
+[
+  {
+    "name": "ecs-starplanet-fe-homepage-prod-alb-sg",
+    "id": "sg-0c5e1de3b43bf2f51",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "443",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "ecs-starplanet-fe-sp-prod-alb-sg",
+    "id": "sg-0f665a0be2b5bfc75",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "443",
+        "sources": [
+          {
+            "source": "pl-22a6434b",
+            "description": "cloudfront"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-elb-admin",
+    "id": "sg-0e1e9f5282b9ae6f8",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          },
+          {
+            "source": "::/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "443",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          },
+          {
+            "source": "::/0",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "ecs-starplanet-be-sp-api-prod-alb-sg",
+    "id": "sg-08b44b19112afad0c",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "8083",
+        "sources": [
+          {
+            "source": "sg-05b8e443474214006",
+            "description": "for ecs-fe-sp"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-external-elb-web",
+    "id": "sg-0c23f37bb4b3052bf",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "80",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          },
+          {
+            "source": "::/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "8180",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          }
+        ]
+      },
+      {
+        "protocol": "tcp",
+        "port_range": "443",
+        "sources": [
+          {
+            "source": "0.0.0.0/0",
+            "description": "-"
+          },
+          {
+            "source": "::/0",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  },
+  {
+    "name": "starpass-internal-elb-was",
+    "id": "sg-05fc70919cf00b468",
+    "vpc_info": "starpass-vpc / vpc-0b4163a5f741002f8",
+    "inbound_rules": [
+      {
+        "protocol": "tcp",
+        "port_range": "8080",
+        "sources": [
+          {
+            "source": "sg-0b9099b6d2f94fa59",
+            "description": "-"
+          },
+          {
+            "source": "sg-01cb2c501938ed0e6",
+            "description": "-"
+          }
+        ]
+      }
+    ],
+    "region": "ap-northeast-2"
+  }
+]

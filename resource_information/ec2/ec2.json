@@ -1,0 +1,64 @@
+[
+    {
+        "name": "starpass-bastion",
+        "id": "i-05073d3c2fca10a6a",
+        "state": "running",
+        "instance_type": "m5.xlarge",
+        "region": "ap-northeast-2",
+        "availability_zone": "ap-northeast-2a",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "subnet_info": "starpass-subnet / subnet-0c8456e32ea9471ae",
+        "public_ip": "118.37.116.217",
+        "private_ip": "172.31.0.10",
+        "security_group": "starpass-admin-sg / sg-01cac86f6dd63bce7, starpass-was-sg / sg-01bac86f3dd83bce7",
+        "iam_role": "starpass-bastion-role",
+        "key_pair": "starpass-bastion-key",
+        "ami_id": "ami-0c8456e32ea9471ae",
+        "platform": "Linux/UNIX",
+        "volumes": [
+            {
+                "volume_id": "vol-0c8456e32ea9471ae",
+                "volume_type": "gp3",
+                "volume_size": 100
+            },
+            {
+                "volume_id": "vol-0c8456e32ea9471ae",
+                "volume_type": "gp2",
+                "volume_size": 400
+            }
+        ],
+        "launch_time": "2026-01-06T00:00:00Z",
+        "detailed_monitoring": "Disabled"
+    },
+    {
+        "name": "starpass-was",
+        "id": "i-05073d3c2fca10a6a",
+        "state": "running",
+        "instance_type": "m5.xlarge",
+        "region": "ap-northeast-2",
+        "availability_zone": "ap-northeast-2a",
+        "vpc_info": "starpass-vpc / vpc-0c8456e32ea9471ae",
+        "subnet_info": "starpass-subnet / subnet-0c8456e32ea9471ae",
+        "public_ip": "118.37.116.217",
+        "private_ip": "172.31.0.10",
+        "security_group": "starpass-admin-sg / sg-01cac86f6dd63bce7, starpass-was-sg / sg-01bac86f3dd83bce7",
+        "iam_role": "starpass-bastion-role",
+        "key_pair": "starpass-bastion-key",
+        "ami_id": "ami-0c8456e32ea9471ae",
+        "platform": "Linux/UNIX",
+        "volumes": [
+            {
+                "volume_id": "vol-0c8456e32ea9471ae",
+                "volume_type": "gp3",
+                "volume_size": 100
+            },
+            {
+                "volume_id": "vol-0c8456e32ea9471ae",
+                "volume_type": "gp2",
+                "volume_size": 400
+            }
+        ],
+        "launch_time": "2026-01-06T00:00:00Z",
+        "detailed_monitoring": "Disabled"
+    }
+]
